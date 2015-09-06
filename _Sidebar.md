@@ -11,6 +11,7 @@
 * **BWAPI and related**
   * [[BWAPI|BWAPI]]
     * [[BWTA|BWTA]]
+    * [[BWSAL|BWSAL]]
 * **UniCraft**
   * [[UniCraft|UniCraft]]
   * [[UniCraft Behavior Trees Architecture|UniCraft Behavior Trees Architecture]]
