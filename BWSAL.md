@@ -1,1 +1,1 @@
-[[BWSAL|https://code.google.com/p/bwsal]] is an addon library.
+[[BWSAL|https://code.google.com/p/bwsal]] is an addon library for [[BWAPI|BWAPI]].
