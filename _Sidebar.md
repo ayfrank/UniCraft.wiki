@@ -10,6 +10,7 @@
   * [[UniCraft|UniCraft]]
   * [[UniCraft Behavior Trees Architecture|UniCraft Behavior Trees Architecture]]
   * [[UniCraft Behavior Trees Concrete Strategy|UniCraft Behavior Trees Concrete Strategy]]
+  * [[UniCraft GOAP|UniCraft GOAP]]
 * **Tenchniques used (or interesting)**
   * [[Behavior Trees|Behavior Trees]]
   * [[Blackboard Systems|Blackboard Systems]]
