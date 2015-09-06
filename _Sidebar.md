@@ -1,10 +1,20 @@
 * [[Home|Home]]
-* [[Starcraft|Starcraft]]
-* [[Competitions|Competitions]]
-* [[BWAPI|BWAPI]]
-  * [[BWTA|BWTA]]
-* [[UniCraft|UniCraft]]
-* [[Behavior Trees|Behavior Trees]]
+
+* Game
+  * [[Starcraft|Starcraft]]
+
+* Competitions
+  * [[Competitions|Competitions]]
+
+* BWAPI framework and related
+  * [[BWAPI|BWAPI]]
+    * [[BWTA|BWTA]]
+
+* UniCraft
+  * [[UniCraft|UniCraft]]
   * [[UniCraft Behavior Trees Architecture|UniCraft Behavior Trees Architecture]]
   * [[UniCraft Behavior Trees Concrete Strategy|UniCraft Behavior Trees Concrete Strategy]]
-* [[Blackboard Systems|Blackboard Systems]]
+
+* Tenchniques used (or that will used)
+  * [[Behavior Trees|Behavior Trees]]
+  * [[Blackboard Systems|Blackboard Systems]]
