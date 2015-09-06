@@ -1,4 +1,4 @@
-* [[Home|Home]]
+* [[Home|**Home**]]
 * **Game**
   * [[Starcraft|Starcraft]]
 * **Competitions**
@@ -10,6 +10,6 @@
   * [[UniCraft|UniCraft]]
   * [[UniCraft Behavior Trees Architecture|UniCraft Behavior Trees Architecture]]
   * [[UniCraft Behavior Trees Concrete Strategy|UniCraft Behavior Trees Concrete Strategy]]
-* **Tenchniques used (or that will used)**
+* **Tenchniques used (or interesting)**
   * [[Behavior Trees|Behavior Trees]]
   * [[Blackboard Systems|Blackboard Systems]]
