@@ -14,6 +14,7 @@
     * [[BWSAL|BWSAL]]
 * **UniCraft**
   * [[UniCraft|UniCraft]]
+    * [[AI Tasks | AI Tasks]]
   * [[UniCraft Behavior Trees Architecture|UniCraft Behavior Trees Architecture]]
   * [[UniCraft Behavior Trees Concrete Strategy|UniCraft Behavior Trees Concrete Strategy]]
   * [[UniCraft GOAP|UniCraft GOAP]]
