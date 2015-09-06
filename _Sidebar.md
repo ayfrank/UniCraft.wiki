@@ -1,9 +1,9 @@
 * **[[Home|Home]]**
 * **Git Repositories**
-  * [Main Repo|https://github.com/ayfrank/UniCraft]
-  * [UniCraft|https://github.com/ayfrank/UniCraft/tree/master/UniCraft]
-  * [Behavior Trees|https://github.com/ayfrank/UniCraft/tree/master/BehaviorTrees]
-  * [GOAP|https://github.com/ayfrank/UniCraft/tree/master/GOAP]
+  * [[Main Repo|https://github.com/ayfrank/UniCraft]]
+  * [[UniCraft|https://github.com/ayfrank/UniCraft/tree/master/UniCraft]]
+  * [[Behavior Trees|https://github.com/ayfrank/UniCraft/tree/master/BehaviorTrees]]
+  * [[GOAP|https://github.com/ayfrank/UniCraft/tree/master/GOAP]]
 * **Game**
   * [[Starcraft|Starcraft]]
 * **Competitions**
