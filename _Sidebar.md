@@ -13,3 +13,4 @@
 * **Tenchniques used (or interesting)**
   * [[Behavior Trees|Behavior Trees]]
   * [[Blackboard Systems|Blackboard Systems]]
+  * [[Goal-Oriented Action Planning (GOAP)|Goal-Oriented Action Planning (GOAP)]]
