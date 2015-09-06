@@ -8,7 +8,7 @@
   * [[Starcraft|Starcraft]]
 * **Competitions**
   * [[Competitions|Competitions]]
-* **BWAPI framework and related**
+* **BWAPI and related**
   * [[BWAPI|BWAPI]]
     * [[BWTA|BWTA]]
 * **UniCraft**
